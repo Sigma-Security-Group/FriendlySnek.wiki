@@ -21,8 +21,9 @@ Enable `Settings > Content & Social > Social permissions > SSG > Direct Messages
 
 2. Attach to the tmux session
     - `tmux -S /tmp/friendly_snek_session attach`
-    > [!TIP]
-    > Use an alias: `alias snek='tmux -S /tmp/friendly_snek_session attach'`
+
+> [!TIP]
+> Use an alias: `alias snek='tmux -S /tmp/friendly_snek_session attach'`
 
 3. Attach to secondary window to pull updates
     - `CTRL + B` `1`
@@ -35,8 +36,9 @@ Enable `Settings > Content & Social > Social permissions > SSG > Direct Messages
     - `python3 main.py`
 
 6. Detach from tmux session
-    > [!IMPORTANT]
-    > `CTRL + D`
+
+> [!IMPORTANT]
+> `CTRL + D`
 
 7. Exit SSH connection
     - `exit`
